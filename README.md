@@ -58,7 +58,7 @@ This repository contains my notes from studying Java Web Programming as part of 
 
 # Java Web Programming
 
-이 Repository에는 인공지능소프트웨어과 하이테크 과정에서 학습한 Java Web Programming 내용을 정리하여 업로드했습니다.
+이 Repository에는 인공지능소프트웨어과 하이테크 과정에서 학습한 웹프로그래밍(JAVA) 내용을 정리했습니다.
 
 ## [1장. 프로그램 발전 과정](https://github.com/LutetiumCalciumLee/Studying_Java_Web_Programming/tree/Ch.01)
 
